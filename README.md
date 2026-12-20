@@ -7,8 +7,6 @@ NearMiss Atlas is an AI-powered road safety intelligence platform that analyses 
 > **3SVK National Research & Cloud Innovation Challenge — Season 4**
 > **Team:** Code Blasters (ID 113) · **Team Leader:** Tanya Garg
 
----
-
 ## Problem
 
 Road crashes are rare and under-reported, but **traffic conflicts** — moments where road users nearly collide — happen constantly and are leading indicators of crash risk. NearMiss Atlas watches ordinary monocular video (CCTV stills, dashcam footage, webcam streams) and flags these precursors automatically, so practitioners can review *where* and *why* risky interactions occur instead of waiting for crash reports.
@@ -164,10 +162,6 @@ Real captures from the live deployment (https://nearmiss-atlas-ai-powered-road-s
 ![Risk Heatmap](assets/screenshots/heatmap.png)
 ![Reports](assets/screenshots/reports.png)
 ![Settings](assets/screenshots/settings.png)
-
-## Demo
-
-Demo video link: *(to be added — placeholder)*.
 
 ## Known Limitations
 
