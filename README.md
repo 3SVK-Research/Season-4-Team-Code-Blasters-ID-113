@@ -86,8 +86,7 @@ Season-4-Team-Code-Blasters-ID-113/
 │   └── tests/                 # node:test smoke tests (npx tsx --test src/tests/)
 └── assets/
     ├── architecture/          # system-architecture.md
-    ├── screenshots/           # (populate with real captures before review)
-    ├── demo.md                # demo walkthrough script
+    ├── screenshots/           # real captures from the live deployment
     └── results/               # evaluation notes & validation plan
 ```
 
@@ -154,9 +153,21 @@ Manual scenario checklist (see `assets/architecture/system-architecture.md`): no
 - **User uploads:** any MP4/WebM/MOV the reviewer supplies; the platform does not redistribute footage.
 - **Recommended public sources for demo:** BDD100K, Cityscapes, or UA-DETRAC clips (each under its own research licence — verify terms before redistribution).
 
+## Screenshots
+
+Real captures from the live deployment (https://nearmiss-atlas-ai-powered-road-safety.onrender.com/):
+
+![Landing page](assets/screenshots/landing-page.png)
+![Dashboard](assets/screenshots/dashboard.png)
+![Video Analysis](assets/screenshots/video-analysis.png)
+![Conflict Events](assets/screenshots/conflict-events.png)
+![Risk Heatmap](assets/screenshots/heatmap.png)
+![Reports](assets/screenshots/reports.png)
+![Settings](assets/screenshots/settings.png)
+
 ## Demo
 
-See `assets/demo.md` for the walkthrough script. Demo video link: *(to be added — placeholder)*.
+Demo video link: *(to be added — placeholder)*.
 
 ## Known Limitations
 
